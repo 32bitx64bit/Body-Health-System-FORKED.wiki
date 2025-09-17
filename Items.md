@@ -1,4 +1,4 @@
-**Plaster **
+**Plaster**
 Plaster will be your best friend in this mod. It grants health to injured body parts. Targetting critical ones first 
 (Broken parts -> Torso / Head -> Random)
 
