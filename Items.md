@@ -22,6 +22,6 @@ Trauma kits are able to revive downed players who have had everything BUT their 
 These kits are quite expensive so use sparingly.
 
 
-Medical bag (Future feature maybe lol)
+**Medical bag (Future feature maybe lol)**
 The medical bag allows you to store all your medical items in a single item slot. 
 (Maybe feature?) Also allows you to use Splints, Ankle braces, Plaster + Dressing (When available) without having to take them out of the medical bag, but adds additonal apply time to each. (Maybe a additional 1.5 seconds so its not overpowered?)
